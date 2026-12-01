@@ -6,9 +6,6 @@
 #   GUI apps (casks) live in ~/Casks.brewfile — OPTIONAL:
 #   brew bundle --file=~/Casks.brewfile
 
-# Taps
-tap "databricks/tap"             # extra formulae channel (see Data below)
-
 # Core - the shell, its plugin manager and this repo
 brew "git"                       # version control
 brew "stow"                      # symlink farm manager (this repo)
@@ -52,5 +49,4 @@ brew "lazydocker"                # docker TUI (alias: ldocker)
 
 # Data & AI
 brew "csvlens"                   # CSV viewer (TUI, no SQL needed)
-brew "databricks/tap/databricks" # Databricks CLI (tap above)
 brew "duckdb"                    # local SQL analytics (Parquet/CSV)
